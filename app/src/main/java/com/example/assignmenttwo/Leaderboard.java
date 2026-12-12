@@ -19,7 +19,6 @@ public class Leaderboard {
 
     public void updateLeaderboard(Player newPlayer) {
         leaderboard.add(newPlayer);
-        // Java's stable sort keeps earlier entries first when scores are tied.
         leaderboard.sort(Comparator.comparingInt(Player::getPlayerScore).reversed());
 
         if (leaderboard.size() > MAX_LEADERBOARD_SIZE) {

@@ -20,5 +20,7 @@
     <string name="leaderboard_title">Leaderboard</string>
     <string name="player_name_required">Enter your name</string>
     <string name="player_avatar_required">Choose an avatar colour</string>
+    <string name="leaderboard_scored">%1$s scored:</string>
+    <string name="leaderboard_points">%1$d</string>
 
 </resources>
