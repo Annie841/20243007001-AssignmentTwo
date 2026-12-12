@@ -3,4 +3,8 @@
     <string name="main_banner_description">Whack-a-Mole</string>
     <string name="main_play_game">Play Game</string>
     <string name="main_leaderboard">Leaderboard</string>
+    <string name="game_time">Time: %1$d</string>
+    <string name="game_score">Score: %1$d</string>
+    <string name="game_time_preview">Time: 30</string>
+    <string name="game_score_preview">Score: 0</string>
 </resources>
