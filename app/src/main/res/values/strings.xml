@@ -17,4 +17,5 @@
     <string name="player_avatar_purple">Purple</string>
     <string name="player_avatar_pink">Pink</string>
     <string name="player_submit">Submit</string>
+    <string name="leaderboard_title">Leaderboard</string>
 </resources>
