@@ -7,4 +7,14 @@
     <string name="game_score">Score: %1$d</string>
     <string name="game_time_preview">Time: 30</string>
     <string name="game_score_preview">Score: 0</string>
+    <string name="player_score_preview">Score: 0</string>
+    <string name="player_name_hint">Enter name</string>
+    <string name="player_avatar_colour">Avatar Colour</string>
+    <string name="player_avatar_grey">Grey</string>
+    <string name="player_avatar_blue">Blue</string>
+    <string name="player_avatar_orange">Orange</string>
+    <string name="player_avatar_green">Green</string>
+    <string name="player_avatar_purple">Purple</string>
+    <string name="player_avatar_pink">Pink</string>
+    <string name="player_submit">Submit</string>
 </resources>
