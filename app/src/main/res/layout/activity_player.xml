@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -38,11 +37,11 @@
             android:id="@+id/et_playername"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="48dp"
             android:autofillHints="name"
             android:hint="@string/player_name_hint"
             android:inputType="textPersonName"
             android:maxLines="1"
+            android:minHeight="48dp"
             android:textColor="@android:color/black"
             android:textColorHint="#757575"
             android:textSize="18sp" />
@@ -126,6 +125,7 @@
             android:id="@+id/btn_submit"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:onClick="onclickSubmit"
             android:text="@string/player_submit"
             android:textAllCaps="false"
             android:textColor="@android:color/white"
