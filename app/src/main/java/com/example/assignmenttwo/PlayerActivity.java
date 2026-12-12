@@ -54,7 +54,9 @@ public class PlayerActivity extends AppCompatActivity {
 
         playerName = findViewById(R.id.et_playername);
         avatarGroup = findViewById(R.id.rg_avatar);
+
         leaderboardInstance = Leaderboard.getInstance();
+        leaderboardInstance.load(this);
     }
 
     public void onclickSubmit(View view) {
@@ -81,9 +83,11 @@ public class PlayerActivity extends AppCompatActivity {
         Player player = new Player(
                 name,
                 ContextCompat.getDrawable(this, avatar),
-                finalScore
+                finalScore,
+                avatar
         );
         leaderboardInstance.updateLeaderboard(player);
+        leaderboardInstance.save(this);
 
         startActivity(new Intent(this, LeaderboardActivity.class));
         finish();
@@ -110,9 +114,9 @@ public class PlayerActivity extends AppCompatActivity {
                 R.drawable.img_pink_mole
         };
 
-        for (int i = 0; i < radioIds.length; i++) {
-            if (checkedId == radioIds[i]) {
-                return avatarIds[i];
+        for (int index = 0; index < radioIds.length; index++) {
+            if (checkedId == radioIds[index]) {
+                return avatarIds[index];
             }
         }
 

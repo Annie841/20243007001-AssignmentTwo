@@ -74,11 +74,12 @@ public class LeaderboardActivity extends AppCompatActivity {
     protected void onResume() {
         super.onResume();
 
-        ArrayList<Player> players = Leaderboard.getInstance().getLeaderboard();
+        Leaderboard leaderboardInstance = Leaderboard.getInstance();
+        leaderboardInstance.load(this);
+        ArrayList<Player> players = leaderboardInstance.getLeaderboard();
 
         for (int index = 0; index < ROW_IDS.length; index++) {
             View row = findViewById(ROW_IDS[index]);
-
             if (index >= players.size()) {
                 row.setVisibility(View.GONE);
                 continue;
