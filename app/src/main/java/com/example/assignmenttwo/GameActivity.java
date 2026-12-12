@@ -1,5 +1,6 @@
 package com.example.assignmenttwo;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.widget.ImageView;
 
@@ -38,14 +39,20 @@ public class GameActivity extends AppCompatActivity {
         );
 
         int[] moleViewIds = {
-                R.id.iv_without_mole_01, R.id.iv_without_mole_02, R.id.iv_without_mole_03,
-                R.id.iv_without_mole_04, R.id.iv_without_mole_05, R.id.iv_without_mole_06,
-                R.id.iv_without_mole_07, R.id.iv_without_mole_08, R.id.iv_without_mole_09
+                R.id.iv_without_mole_01,
+                R.id.iv_without_mole_02,
+                R.id.iv_without_mole_03,
+                R.id.iv_without_mole_04,
+                R.id.iv_without_mole_05,
+                R.id.iv_without_mole_06,
+                R.id.iv_without_mole_07,
+                R.id.iv_without_mole_08,
+                R.id.iv_without_mole_09
         };
 
         ArrayList<ImageView> moleViews = new ArrayList<>();
-        for (int id : moleViewIds) {
-            moleViews.add(findViewById(id));
+        for (int viewId : moleViewIds) {
+            moleViews.add(findViewById(viewId));
         }
 
         gameLogic = new GameLogic(
@@ -60,11 +67,19 @@ public class GameActivity extends AppCompatActivity {
     protected void onStart() {
         super.onStart();
         gameLogic.startGame();
+        gameLogic.startTimer(this::openPlayerScreen);
     }
 
     @Override
     protected void onStop() {
         gameLogic.stopGame();
         super.onStop();
+    }
+
+    private void openPlayerScreen() {
+        Intent intent = new Intent(this, PlayerActivity.class);
+        intent.putExtra(PlayerActivity.EXTRA_FINAL_SCORE, gameLogic.getCurrentScore());
+        startActivity(intent);
+        finish();
     }
 }
